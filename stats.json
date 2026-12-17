@@ -1,7 +1,7 @@
 {
   "repos": 19,
   "followers": 6,
-  "commits": 160,
+  "commits": 165,
   "lc_total": 52,
   "lc_easy": 31,
   "lc_medium": 21,
@@ -9,11 +9,11 @@
   "langs": [
     [
       "JavaScript",
-      51.7
+      51.4
     ],
     [
       "Python",
-      28.4
+      28.8
     ],
     [
       "TypeScript",
@@ -21,7 +21,7 @@
     ],
     [
       "CSS",
-      6.4
+      6.3
     ],
     [
       "HTML",
